@@ -1,0 +1,25 @@
+/*
+Template Name: JLV Chat Pro - Responsive Bootstrap 5 Chat App
+Author: Axion AI
+Version: 1.0.0
+Website: https://axionai.com/
+Contact: support@axionai.com
+File: Custom Bootstrap Css File
+*/
+
+
+//Core files
+@import "./node_modules/bootstrap/scss/functions";
+@import "./node_modules/bootstrap/scss/variables";
+@import "variables";
+@import "variables-dark";
+@import "./node_modules/bootstrap/scss/bootstrap";
+
+@import "custom/components/root";
+@import "custom/components/reboot";
+@import "custom/components/backgrounds";
+@import "custom/components/badge";
+@import "custom/components/buttons";
+@import "custom/components/accordion";
+@import "custom/components/modals";
+@import "custom/components/dropdown";
